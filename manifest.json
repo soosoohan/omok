@@ -8,12 +8,12 @@
   "theme_color": "#ffffff",
   "icons": [
     {
-      "src": "https://soosooland.com/omok/omok-icon-192.png",
+      "src": "https://soosooland.com/omok/omok192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "https://soosooland.com/omok/omok-icon-512.png",
+      "src": "https://soosooland.com/omok/omok512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
